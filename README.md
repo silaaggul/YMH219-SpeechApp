@@ -66,9 +66,11 @@ Servis sınıfları arayüzden bağımsızdır; olaylar arka plan iş parçacı�
 
 ## Ekran Görüntüleri
 
-![Text-to-Speech](docs/screenshots/01-text-to-speech.png)
+<img width="2212" height="1498" alt="Ekran Resmi 2026-11-28 22 18 21" src="https://github.com/user-attachments/assets/8334e921-231b-4bf2-8edd-49343fd92a3e" />
 
-![Speech-to-Text](docs/screenshots/02-speech-to-text.png)
+
+<img width="2212" height="1491" alt="Ekran Resmi 2026-11-28 22 10 12" src="https://github.com/user-attachments/assets/1ed0d3d5-d720-42ec-8d69-f9d60abd3e3d" />
+
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
