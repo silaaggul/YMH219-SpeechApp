@@ -79,6 +79,6 @@ Servis sınıfları arayüzden bağımsızdır; olaylar arka plan iş parçacı�
 
 ## Öğrenci Bilgileri
 
-Öğrenci: Sıla Ağgül
-Öğrenci No: 250541020
-Ders: Nesne Tabanlı Programlama (YMH 219)
+**Öğrenci:** Sıla Ağgül  
+**Öğrenci No:** 250541020  
+**Ders:** Nesne Tabanlı Programlama (YMH 219)
