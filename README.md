@@ -1,6 +1,6 @@
 # YMH219-SpeechApp
 
-Nesne Tabanlı Programlama (YMH 219) – Speech-to-Text ve Text-to-Speech uygulaması
+Nesne Tabanlı Programlama (YMH 219) – Speech-to-Text ve Text-to-Speech uygulaması.
 
 
 Windows Forms (C# / .NET 10) ile geliştirilmiş, **metni sesli okuyan (Text-to-Speech)** ve **mikrofondan alınan konuşmayı metne çeviren (Speech-to-Text)** çift yönlü bir masaüstü uygulamasıdır
