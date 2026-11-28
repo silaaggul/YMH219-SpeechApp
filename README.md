@@ -15,7 +15,7 @@ Windows Forms (C# / .NET 10) ile geliştirilmiş, **metni sesli okuyan (Text-to-
 
 ## Kurulum ve Çalıştırma
 
-Gereksinimler: **Windows 10/11**, **.NET 10 SDK** ve (isteğe bağlı) Visual Studio 2026. Konuşma tanıma için bir mikrofon, seslendirme için bir hoparlör/kulaklık gerekir
+Gereksinimler: **Windows 10/11**, **.NET 10 SDK** ve (isteğe bağlı) Visual Studio 2026. Konuşma tanıma için bir mikrofon, seslendirme için bir hoparlör/kulaklık gerekir.
 
 **Visual Studio ile:** `YMH219-SpeechApp.sln` dosyasını açın ve `F5`'e basın (NuGet paketleri otomatik yüklenir).
 
