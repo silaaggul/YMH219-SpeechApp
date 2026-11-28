@@ -2,6 +2,7 @@
 
 Nesne Tabanlı Programlama (YMH 219) – Speech-to-Text ve Text-to-Speech uygulaması.
 
+
 Windows Forms (C# / .NET 10) ile geliştirilmiş, **metni sesli okuyan (Text-to-Speech)** ve **mikrofondan alınan konuşmayı metne çeviren (Speech-to-Text)** çift yönlü bir masaüstü uygulamasıdır.
 
 ## Kullanılan Teknolojiler
@@ -78,5 +79,6 @@ Servis sınıfları arayüzden bağımsızdır; olaylar arka plan iş parçacı�
 
 ## Öğrenci Bilgileri
 
-- **Ad Soyad:** ........................
-- **Öğrenci No:** ........................
+Öğrenci: Sıla Ağgül
+Öğrenci No: 250541020
+Ders: Nesne Tabanlı Programlama (YMH 219)
